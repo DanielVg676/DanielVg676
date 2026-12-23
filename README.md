@@ -75,7 +75,7 @@ Fuera del código, me vas a encontrar entrenando o cocinando.
 
 **Arquitectura y prácticas**
 
-`Microservicios` · `Arquitectura hexagonal` · `Multi-tenant` · `Serverless` · `Row-Level Security` · `RBAC` · `SOLID` · `TDD` · `Scrum`
+`Microservicios` · `Arquitectura hexagonal` · `Multi-tenant` · `Serverless` · `Row-Level Security` · `RBAC` · `TDD` · `Scrum`
 
 ---
 
